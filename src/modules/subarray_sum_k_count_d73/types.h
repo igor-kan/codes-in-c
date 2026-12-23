@@ -1,0 +1,19 @@
+#ifndef SUBARRAY_SUM_K_COUNT_D73_TYPES_H
+#define SUBARRAY_SUM_K_COUNT_D73_TYPES_H
+
+#include <stdbool.h>
+#include <stddef.h>
+#include <stdint.h>
+
+typedef struct {
+    int64_t count;
+    uint32_t n;
+    int valid;
+} subarray_sum_k_count_d73_report_t;
+
+typedef struct {
+    uint32_t version;
+    uint32_t flags;
+} subarray_sum_k_count_d73_meta_t;
+
+#endif /* SUBARRAY_SUM_K_COUNT_D73_TYPES_H */
